@@ -1,3 +1,4 @@
+jupyter==1.1.1
 matplotlib==3.10.8
 mglearn==0.2.0
 numpy==2.4.2
